@@ -1,0 +1,6 @@
+# This fork is a rhizoid cutting: its tracking branch is rust-lang/rust-analyzer's, its changes are on this branch.
+origin = "rust-lang/rust-analyzer"
+tracked_ref = "master"
+last_synced_commit = "c8e2fba1449f4b3435d914dfd54339d4c61a7d07"
+added_as = "created"
+attached_on = "2026-12-08"
